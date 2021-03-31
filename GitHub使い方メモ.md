@@ -3,4 +3,4 @@
 * [VSCodeでPandocを使ってマークダウンをWord化した話](https://note.com/suhahide/n/nd5ade68cec8e)
 * [Pandoc   a universal document converter](https://pandoc.org/)
 * [VSCodeでMarkdownを Word や PDF に変換してみる](https://www.doraxdora.com/blog/2018/11/09/post-6681/)
-
+* [Markdown記法 サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7)
