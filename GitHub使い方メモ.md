@@ -5,3 +5,4 @@
 * [VSCodeでMarkdownを Word や PDF に変換してみる](https://www.doraxdora.com/blog/2018/11/09/post-6681/)
 * [Markdown記法 サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7)
 * [GithubのREADMEにのせる画像の置き場所](https://cakecatz.hatenadiary.com/entry/2015/02/10/214942)
+* [リポジトリ内でブランチを作成および削除する](https://docs.github.com/ja/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository)
