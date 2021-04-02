@@ -6,3 +6,4 @@
 * [Markdown記法 サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7)
 * [GithubのREADMEにのせる画像の置き場所](https://cakecatz.hatenadiary.com/entry/2015/02/10/214942)
 * [リポジトリ内でブランチを作成および削除する](https://docs.github.com/ja/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository)
+* [忘れがちなGit & GitHubのTips集 – ファイル/ディレクトリ/リポジトリの変更時の操作](https://mae.chab.in/archives/2440)
